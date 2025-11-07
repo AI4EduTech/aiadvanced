@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academic Vocabulary</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 20px;
+            background-color: #f4f4f9;
+        }
+        h1 {
+            color: #333;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            background-color: white;
+            margin-bottom: 30px;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px 15px;
+            text-align: left;
+            vertical-align: top;
+        }
+        th {
+            background-color: #007bff;
+            color: white;
+            font-weight: bold;
+        }
+        tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+        .read-row-icon {
+            cursor: pointer;
+            color: #28a745;
+            margin-left: 5px;
+            font-size: 1.2em;
+            transition: color 0.2s;
+        }
+        .read-row-icon:hover {
+            color: #1e7e34;
+        }
+        .word-text {
+            font-weight: bold;
+        }
+        .pinyin {
+            font-size: 0.9em;
+            color: #666;
+            margin-top: 3px;
+        }
+        .explanation {
+            font-style: italic;
+            color: #555;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Academic Vocabulary</h1>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>English Word</th>
+                    <th>Chinese Translation</th>
+                    <th>Example</th>
+                    <th>Explanation</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr id="row-0">
+                    <td>
+                        <span id="eng-0" class="word-text">Epistemological</span>
+                        <i class="fas fa-volume-up read-row-icon" 
+                           onclick="speakRow('eng-0', 'zh-0', 'ex-0', 'nuance-0')"
+                           title="Click to read the whole row"></i>
+                    </td>
+                    <td>
+                        <span id="zh-0">认识论的</span>
+                        <div class="pinyin">(rènshí lùn de)</div>
+                    </td>
+                    <td id="ex-0">The paper focused on the epistemological challenges of defining truth in quantum mechanics.</td>
+                    <td><span id="nuance-0" class="explanation">(adj.) Relating to the theory of knowledge, especially concerning its methods, validity, and scope, and the distinction between justified belief and opinion.</span></td>
+                </tr>
+                <tr id="row-1">
+                    <td>
+                        <span id="eng-1" class="word-text">Ancillary</span>
+                        <i class="fas fa-volume-up read-row-icon" 
+                           onclick="speakRow('eng-1', 'zh-1', 'ex-1', 'nuance-1')"
+                           title="Click to read the whole row"></i>
+                    </td>
+                    <td>
+                        <span id="zh-1">辅助的, 附属的</span>
+                        <div class="pinyin">(fǔzhù de, fùshǔ de)</div>
+                    </td>
+                    <td id="ex-1">The ancillary research team provided critical data analysis for the main expedition.</td>
+                    <td><span id="nuance-1" class="explanation">(adj.) Providing necessary support to the primary activities or operation of an organization, system, etc.; auxiliary.</span></td>
+                </tr>
+                <tr id="row-2">
+                    <td>
+                        <span id="eng-2" class="word-text">Contravene</span>
+                        <i class="fas fa-volume-up read-row-icon" 
+                           onclick="speakRow('eng-2', 'zh-2', 'ex-2', 'nuance-2')"
+                           title="Click to read the whole row"></i>
+                    </td>
+                    <td>
+                        <span id="zh-2">违反</span>
+                        <div class="pinyin">(wéifǎn)</div>
+                    </td>
+                    <td id="ex-2">Publishing preliminary results would contravene the journal's strict embargo policy.</td>
+                    <td><span id="nuance-2" class="explanation">(v.) To violate the prohibition or order of (a law, treaty, or code of conduct); to conflict with.</span></td>
+                </tr>
+                <tr id="row-3">
+                    <td>
+                        <span id="eng-3" class="word-text">Prevarication</span>
+                        <i class="fas fa-volume-up read-row-icon" 
+                           onclick="speakRow('eng-3', 'zh-3', 'ex-3', 'nuance-3')"
+                           title="Click to read the whole row"></i>
+                    </td>
+                    <td>
+                        <span id="zh-3">含糊其辞</span>
+                        <div class="pinyin">(hán hú qí cí)</div>
+                    </td>
+                    <td id="ex-3">The board detected the manager's prevarication when he avoided giving direct answers about the budget shortfall.</td>
+                    <td><span id="nuance-3" class="explanation">(n.) The action of speaking or acting in an evasive way; sidestepping the truth.</span></td>
+                </tr>
+                <tr id="row-4">
+                    <td>
+                        <span id="eng-4" class="word-text">Ineluctable</span>
+                        <i class="fas fa-volume-up read-row-icon" 
+                           onclick="speakRow('eng-4', 'zh-4', 'ex-4', 'nuance-4')"
+                           title="Click to read the whole row"></i>
+                    </td>
+                    <td>
+                        <span id="zh-4">逃不掉的, 不可避免的</span>
+                        <div class="pinyin">(táo bù diào de, bù kě bì miǎn de)</div>
+                    </td>
+                    <td id="ex-4">The decay of the satellite's orbit proved to be an ineluctable consequence of atmospheric drag.</td>
+                    <td><span id="nuance-4" class="explanation">(adj.) Unable to be resisted or avoided; inescapable.</span></td>
+                </tr>
+                <tr id="row-5">
+                    <td>
+                        <span id="eng-5" class="word-text">Disparate</span>
+                        <i class="fas fa-volume-up read-row-icon" 
+                           onclick="speakRow('eng-5', 'zh-5', 'ex-5', 'nuance-5')"
+                           title="Click to read the whole row"></i>
+                    </td>
+                    <td>
+                        <span id="zh-5">迥然不同的</span>
+                        <div class="pinyin">(jiǒng rán bù tóng de)</div>
+                    </td>
+                    <td id="ex-5">The committee struggled to integrate the disparate findings from the qualitative and quantitative studies.</td>
+                    <td><span id="nuance-5" class="explanation">(adj.) Fundamentally different or distinct in kind; entirely dissimilar.</span></td>
+                </tr>
+                <tr id="row-6">
+                    <td>
+                        <span id="eng-6" class="word-text">Hermeneutic</span>
+                        <i class="fas fa-volume-up read-row-icon" 
+                           onclick="speakRow('eng-6', 'zh-6', 'ex-6', 'nuance-6')"
+                           title="Click to read the whole row"></i>
+                    </td>
+                    <td>
+                        <span id="zh-6">解释学的</span>
+                        <div class="pinyin">(jiěshì xué de)</div>
+                    </td>
+                    <td id="ex-6">A deep understanding of the source material requires a sound hermeneutic approach to historical context.</td>
+                    <td><span id="nuance-6" class="explanation">(adj.) Concerned with theory and methodology of interpretation, especially of texts.</span></td>
+                </tr>
+                <tr id="row-7">
+                    <td>
+                        <span id="eng-7" class="word-text">Teleological</span>
+                        <i class="fas fa-volume-up read-row-icon" 
+                           onclick="speakRow('eng-7', 'zh-7', 'ex-7', 'nuance-7')"
+                           title="Click to read the whole row"></i>
+                    </td>
+                    <td>
+                        <span id="zh-7">目的论的</span>
+                        <div class="pinyin">(mùdì lùn de)</div>
+                    </td>
+                    <td id="ex-7">The scientist rejected the teleological argument, insisting that evolutionary change is random, not goal-directed.</td>
+                    <td><span id="nuance-7" class="explanation">(adj.) Relating to or involving the explanation of phenomena in terms of the purpose they serve rather than of the cause by which they arise.</span></td>
+                </tr>
+                <tr id="row-8">
+                    <td>
+                        <span id="eng-8" class="word-text">Assiduous</span>
+                        <i class="fas fa-volume-up read-row-icon" 
+                           onclick="speakRow('eng-8', 'zh-8', 'ex-8', 'nuance-8')"
+                           title="Click to read the whole row"></i>
+                    </td>
+                    <td>
+                        <span id="zh-8">刻苦的, 勤勉的</span>
+                        <div class="pinyin">(kèkǔ de, qínmiǎn de)</div>
+                    </td>
+                    <td id="ex-8">She was praised for her assiduous attention to detail in documenting the experimental procedures.</td>
+                    <td><span id="nuance-8" class="explanation">(adj.) Showing great care and perseverance; diligent.</span></td>
+                </tr>
+                <tr id="row-9">
+                    <td>
+                        <span id="eng-9" class="word-text">Pervasive</span>
+                        <i class="fas fa-volume-up read-row-icon" 
+                           onclick="speakRow('eng-9', 'zh-9', 'ex-9', 'nuance-9')"
+                           title="Click to read the whole row"></i>
+                    </td>
+                    <td>
+                        <span id="zh-9">遍及的, 弥漫的</span>
+                        <div class="pinyin">(biànjí de, mí màn de)</div>
+                    </td>
+                    <td id="ex-9">The pervasive use of complex jargon made the introductory textbook inaccessible to new students.</td>
+                    <td><span id="nuance-9" class="explanation">(adj.) Spreading widely throughout an area or a group of people (especially of an unwelcome influence or physical effect).</span></td>
+                </tr>
+                <tr id="row-10">
+                    <td>
+                        <span id="eng-10" class="word-text">Erudition</span>
+                        <i class="fas fa-volume-up read-row-icon" 
+                           onclick="speakRow('eng-10', 'zh-10', 'ex-10', 'nuance-10')"
+                           title="Click to read the whole row"></i>
+                    </td>
+                    <td>
+                        <span id="zh-10">博学</span>
+                        <div class="pinyin">(bóxué)</div>
+                    </td>
+                    <td id="ex-10">The professor's erudition was evident not only in his lectures but also in his ability to quote obscure ancient sources.</td>
+                    <td><span id="nuance-10" class="explanation">(n.) The quality of having or showing great knowledge or learning; scholarship.</span></td>
+                </tr>
+                <tr id="row-11">
+                    <td>
+                        <span id="eng-11" class="word-text">Didactic</span>
+                        <i class="fas fa-volume-up read-row-icon" 
+                           onclick="speakRow('eng-11', 'zh-11', 'ex-11', 'nuance-11')"
+                           title="Click to read the whole row"></i>
+                    </td>
+                    <td>
+                        <span id="zh-11">说教的</span>
+                        <div class="pinyin">(shuōjiào de)</div>
+                    </td>
+                    <td id="ex-11">The machine's constant, dry feedback felt overly didactic to the human learner.</td>
+                    <td><span id="nuance-11" class="explanation">(adj.) Intended to teach, particularly in having moral instruction or a heavy instructional tone.</span></td>
+                </tr>
+            </tbody>
+        </table>
+
+        <script>
+            // Check for Web Speech API support
+            if (!('speechSynthesis' in window)) {
+                alert('Your browser does not support Web Speech API. Audio functionality will not work.');
+            }
+
+            // --- SPEECH FUNCTIONALITY ---
+
+            const synth = window.speechSynthesis;
+            let speechQueue = [];
+            let isSpeaking = false;
+
+            // Function to add an utterance to the queue and manage playback
+            function speakInQueue(text, lang, rate) {
+                const utterance = new SpeechSynthesisUtterance(text);
+                utterance.lang = lang; 
+                utterance.rate = rate;
+                
+                utterance.onend = () => {
+                    speechQueue.shift();
+                    if (speechQueue.length > 0) {
+                        synth.speak(speechQueue[0]);
+                    } else {
+                        isSpeaking = false;
+                    }
+                };
+                
+                speechQueue.push(utterance);
+                
+                if (speechQueue.length === 1 && !isSpeaking) {
+                    isSpeaking = true;
+                    synth.speak(speechQueue[0]);
+                }
+            }
+
+            // Main function to read the entire row content
+            function speakRow(engId, zhId, exId, nuanceId) {
+                if (synth.speaking) {
+                    synth.cancel();
+                }
+                speechQueue = [];
+                isSpeaking = false;
+
+                const engText = document.getElementById(engId).textContent.trim();
+                const zhTextFull = document.getElementById(zhId).textContent.trim();
+                const exampleText = document.getElementById(exId).textContent.trim(); 
+                const nuanceText = document.getElementById(nuanceId).textContent.trim();
+                
+                // 1. English Word
+                speakInQueue(engText, 'en-US', 1.0);
+                
+                // 2. Chinese Translation
+                const zhTextOnly = zhTextFull.replace(/[^一-鿿]/g, ''); 
+                if (zhTextOnly) {
+                    speakInQueue(" ... ", 'en-US', 1.0); 
+                    speakInQueue(zhTextOnly, 'zh-CN', 0.85); 
+                }
+
+                // 3. Example Sentence 
+                if (exampleText) {
+                    speakInQueue(" . . . For example: ", 'en-US', 1.0); 
+                    speakInQueue(exampleText, 'en-US', 1.0); 
+                }
+
+                // 4. Explanation
+                if (nuanceText) {
+                    speakInQueue(". ", 'en-US', 1.0); 
+                    speakInQueue(nuanceText, 'en-US', 0.95); 
+                }
+            }
+        </script>
+    </div>
+</body>
+</html>
